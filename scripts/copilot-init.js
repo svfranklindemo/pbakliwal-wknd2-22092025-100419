@@ -1,4 +1,4 @@
-import { uploadAsset } from './asset-upload.js';
+import { uploadAsset } from 'https://publish-p121371-e1189853.adobeaemcloud.com/content/dam/zoltardemopilotjs/asset-upload.js';
 // Check if copilot parameter exists in URL
 const urlParams = new URLSearchParams(window.location.search);
 const shouldLoadCopilot = urlParams.has('copilotEditor') || urlParams.has('copilotPreview');
