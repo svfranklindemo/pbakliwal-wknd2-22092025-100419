@@ -1,16 +1,16 @@
 {
   "mappings": [
-    "/content/pbakliwal-new-site/language-masters/en:/",
-    "/content/pbakliwal-new-site/language-masters/en/:/",
-    "/content/pbakliwal-new-site/language-masters/en/:/en/",
-    "/content/pbakliwal-new-site/configuration:/.helix/config.json",
-    "/content/pbakliwal-new-site/metadata:/metadata.json",
-    "/content/pbakliwal-new-site/redirects:/redirects.json",
-    "/content/pbakliwal-new-site/placeholders:/placeholders.json",
-    "/content/pbakliwal-new-site.resource/language-masters/en/query-index.json:/en/query-index.json"
+    "/content/2253c732-347e-40d9-8162-66dd6748d041/language-masters/en:/",
+    "/content/2253c732-347e-40d9-8162-66dd6748d041/language-masters/en/:/",
+    "/content/2253c732-347e-40d9-8162-66dd6748d041/language-masters/en/:/en/",
+    "/content/2253c732-347e-40d9-8162-66dd6748d041/configuration:/.helix/config.json",
+    "/content/2253c732-347e-40d9-8162-66dd6748d041/metadata:/metadata.json",
+    "/content/2253c732-347e-40d9-8162-66dd6748d041/redirects:/redirects.json",
+    "/content/2253c732-347e-40d9-8162-66dd6748d041/placeholders:/placeholders.json",
+    "/content/2253c732-347e-40d9-8162-66dd6748d041.resource/language-masters/en/query-index.json:/en/query-index.json"
   ],
   "includes": [
-    "/content/pbakliwal-new-site/",
-    "/content/dam/pbakliwal-new-site/"
+    "/content/2253c732-347e-40d9-8162-66dd6748d041/",
+    "/content/dam/2253c732-347e-40d9-8162-66dd6748d041/"
   ]
 }
